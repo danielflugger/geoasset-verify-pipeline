@@ -1,0 +1,116 @@
+{
+  "source": {
+    "fetched": "2026-12-22",
+    "pluto_version": "26v3",
+    "energy_report_year": "2025",
+    "building_outlines": 45169
+  },
+  "filings": 6053,
+  "status": {
+    "verified": 0.679828184371386,
+    "discrepancy_flagged": 0.21724764579547332,
+    "insufficient_data": 0.1029241698331406,
+    "processing_error": 0.0
+  },
+  "old_rules_flagged": 0.6702461589294565,
+  "checks": {
+    "address": {
+      "ran_on": 4085,
+      "flagged": 0.009057527539779682
+    },
+    "location": {
+      "ran_on": 5996,
+      "flagged": 0.10406937958639093
+    },
+    "size": {
+      "ran_on": 4825,
+      "flagged": 0.07150259067357513
+    },
+    "year": {
+      "ran_on": 4820,
+      "flagged": 0.09107883817427385
+    }
+  },
+  "planted_mistakes": {
+    "Wrong lot, same block": {
+      "records": 4083,
+      "flagged": 0.9936321332353661,
+      "still_verified": 0.0029390154298310064,
+      "on_records_both_versions_pass": {
+        "records": 1746,
+        "flagged": 0.9965635738831615,
+        "old_rules_flagged": 0.9925544100801833
+      }
+    },
+    "Wrong lot, next door": {
+      "records": 4077,
+      "flagged": 0.9757174392935982,
+      "still_verified": 0.012999754721609027,
+      "on_records_both_versions_pass": {
+        "records": 1743,
+        "flagged": 0.9770510613884108,
+        "old_rules_flagged": 0.9581181870338497
+      }
+    },
+    "Map point moved 200 m": {
+      "records": 4115,
+      "flagged": 0.9975698663426489,
+      "still_verified": 0.002430133657351154,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.998282770463652,
+        "old_rules_flagged": 0.9994275901545506
+      }
+    },
+    "Map point moved 50 m": {
+      "records": 4115,
+      "flagged": 0.7287970838396112,
+      "still_verified": 0.27120291616038883,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.7550085861476817,
+        "old_rules_flagged": 0.6033199771036062
+      }
+    },
+    "Size missing its last digit": {
+      "records": 4115,
+      "flagged": 0.8891859052247874,
+      "still_verified": 0.11081409477521263,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.95649685174585,
+        "old_rules_flagged": 0.9977103606182026
+      }
+    },
+    "Size entered in square metres": {
+      "records": 4115,
+      "flagged": 0.8891859052247874,
+      "still_verified": 0.11081409477521263,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.95649685174585,
+        "old_rules_flagged": 0.9977103606182026
+      }
+    },
+    "Size 30% too large": {
+      "records": 4115,
+      "flagged": 0.7722964763061968,
+      "still_verified": 0.22770352369380317,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.8797939324556382,
+        "old_rules_flagged": 0.9977103606182026
+      }
+    },
+    "One wrong digit in the year": {
+      "records": 4115,
+      "flagged": 0.29866342648845684,
+      "still_verified": 0.7013365735115431,
+      "on_records_both_versions_pass": {
+        "records": 1747,
+        "flagged": 0.3056668574699485,
+        "old_rules_flagged": 0.0
+      }
+    }
+  }
+}
